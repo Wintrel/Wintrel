@@ -1,5 +1,6 @@
 <p align="center">
-  <img width="800" height="450" alt="winterbloom" src="https://github.com/user-attachments/assets/a7dfae80-e93f-465d-a209-b7bb3dabcfc4" />
+  <img width="2172" height="724" alt="sigruneyes" src="https://github.com/user-attachments/assets/bb7c7edb-8f4a-490c-92c5-6f20eed0a89a" />
+ />
 </p>
 
 <h1 align="center">WINTREL</h1>
